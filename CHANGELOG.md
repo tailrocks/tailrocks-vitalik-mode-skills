@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-30
+
+Vitalik Mode moved to the `agent-modes` plugin of `tailrocks-plugins`. See the
+migration guide in `README.md`.
+
 ## Standalone plugin retirement
 
 Vitalik Mode moved to the private Tailrocks Agent Policy package. See the
