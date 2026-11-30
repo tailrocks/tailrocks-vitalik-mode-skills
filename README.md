@@ -33,6 +33,7 @@ it before you switch.
 - `/agent-modes:vitalik-mode status` shows whether it is on.
 - `/agent-modes:vitalik-mode off` turns it off.
 
-Only the user can turn the mode on.
+Only the user can turn the mode on. The plugin is for Claude Code only. There is
+no package for other hosts yet.
 
 [plugins]: https://github.com/tailrocks/tailrocks-plugins
